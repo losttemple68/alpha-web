@@ -1,0 +1,16 @@
+# 图片、二进制资源
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+
+# 源码类：标记为文本，检出时按需处理换行
+*.md text
+*.js text
+*.ts text
+*.tsx text
+*.css text
+*.json text
+*.html text
+*.sh text eol=lf
